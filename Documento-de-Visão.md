@@ -24,6 +24,7 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 ## 2.3 Instrução de posição do produto
 |Para|o corpo docente e responsáveis|
+|----------------|--------|
 |que|necessitam de uma ferramenta para o controle e posse das chaves|
 |o(a)|Escola X é uma aplicação web|
 |que|faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis cientes e aumentando o controle da direção|
