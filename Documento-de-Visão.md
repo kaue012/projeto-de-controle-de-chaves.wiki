@@ -26,10 +26,14 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |Para|o corpo docente e responsáveis|
 |----------------|--------|
 |que|necessitam de uma ferramenta para o controle e posse das chaves|
-|o(a)|Escola X é uma aplicação web|
+|o|Projeto keys e uma aplicação web|
 |que|faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis cientes e aumentando o controle da direção|
 |diferente do|método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos|
 |nosso produto|é um alternativa gratuita e funcional para o problema existente.|
 
 # 3 Descrições da parte interessada
 ## 3.1 Resumo da parte interessada
+|Nome|Descrição|Responsabilidade|
+|----------------|--------|
+|Equipe de desenvolvimento|Estudantes da Universidade de Brasília da disciplina de MDS.|Desenvolver e Implementar o software.|
+|Equipe de Gestão de Projeto|Estudantes da Universidade de Brasília da disciplina de GPP.|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
