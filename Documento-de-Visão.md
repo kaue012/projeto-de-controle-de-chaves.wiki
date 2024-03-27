@@ -28,21 +28,21 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |que|necessitam de uma ferramenta para o controle e posse das chaves|
 |o|Projeto keys e uma aplicação web|
 |que|faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis cientes e aumentando o controle da direção|
-|diferente do|método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos|
+|diferente do|método será feito manualmente e do aplicativo Acadêmico por professores, servidores acadêmico e por alunos autorizados|
 |nosso produto|é um alternativa gratuita e funcional para o problema existente.|
 
 # 3 Descrições da parte interessada
 ## 3.1 Resumo da parte interessada
 |Nome|Descrição|Responsabilidade|
 |----|-----------|--------|
-|Equipe de desenvolvimento|Estudantes da Universidade de Brasília da disciplina de MDS|Desenvolver e Implementar o software|
-|Equipe de Gestão de Projeto|Estudantes da Universidade de Brasília da disciplina de GPP|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções|
+|Equipe de desenvolvimento|Estudantes do IFPI-Campus Angical do Piauí |Desenvolver e Implementar o software|
+|Equipe de Gestão de Projeto|...|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções|
 |Clientes|Centro de Ensino Médio 01 do Gama|Disponibilizar informações sobre os alunos|
 
 ##3.2 Principais necessidades da parte interessada
 |Necessidade|Prioridade	|Interesses|Solução atual|Solução proposta|
 |------------|-----------|----------|-------------|---------------|
-|Gerir a vida acadêmica dos alunos.|Alta|Manter o controle diário de entrada/saída dos alunos e controlar as atividades acadêmicas|Método manual e ineficiente, utilizando também o aplicativo Acadêmicos Total Pais e Filhos.|Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.|
+|Gerir a vida acadêmica dos alunos.|Alta|Manter o controle diário de entrada/saída das chaves e controlar as atividades acadêmicas|Método manual e ineficiente, utilizando também o aplicativo Acadêmicos Total Pais e Filhos.|Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.|
 |Notificar os responsáveis.|Alta|Informar os responsáveis sobre entrada/saída e vida acadêmica dos alunos|Os responsáveis recebem um SMS sobre a entrada dos alunos, mas não possuem uma forma digital de acessar o histórico do alunos.|Os responsáveis receberão um SMS informando a entrada e saída do aluno, além de uma plataforma web para acessar o histórico escolar do estudante.|
 
 # 4 Visão geral do produto
