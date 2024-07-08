@@ -16,13 +16,13 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 # 2.2 Descrições de Casos de Uso
 |Caso de Uso|Descrição|
 |-----------|---------|
-|UC01 - Manter alunos|Criar, alterar ou deletar um aluno.|
-|UC02 - Registrar advertência|Registrar uma nova advertência para um aluno.|
-|UC03 - Registrar suspensões|Registrar uma nova suspensão para um aluno.|
-|UC04 - Registrar notificação|Registrar notificação para aluno.|
-|UC05 - Manter Responsáveis|Criar, alterar ou deletar um responsável de um aluno|
-|UC06 - Consultar aluno|Fazer a busca pelo o histórico de um aluno.|
-|UC07 - Visualizar número de faltas|Acessar o número de faltas de um determinado aluno.|
+|UC01 - Cadrastrar posse da Chave|Cadrastar entrga da chave pra um usuário.|
+|UC02 - Consultar posse da chave.|Saber quem esta com a chave, local hora é data.|
+|UC03 - Transferir posse da Chave|Somente usuários autorizados podem fazer esta ação.|
+|UC04 - Solicitar uma autorização|Usuario faz uma requisição para ter a autorização da posse da chave.|
+|UC05 - Atualizar posse da chave.|Saber qual usuário esta com a chave.|
+|UC06 - Retirar posse da Chave|Tempo de entrega alcançada e o usuário perderá a posse da chave.|
+|UC07 - Manter Chave|Fazer uma solicitação para continuar com a posse da chave.|
 |UC08 - Visualizar Boletim|Acessar o boletim de um determinado aluno.|
 |UC09 - Visualizar advertências/suspensões|Acessar o número de advertências/suspensões de um determinado aluno.|
 |UC10 - Dar nota|Adicionar notas dos alunos.|
