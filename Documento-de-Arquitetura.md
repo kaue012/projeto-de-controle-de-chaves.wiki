@@ -30,3 +30,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |UC12 - Notificar os Responsáveis|Mandar SMS para os responsáveis após entrada/saída do aluno.|
 |UC13 - Manter corpo docente|Criar, alterar ou deletar um membro do corpo docente.|
 |UC14 - Fazer login|Acessar funcionalidades do sistema.|
+# 3 Visão Lógica
+## 3.1 Classe
+![kaue](https://github.com/user-attachments/assets/6e146699-e27c-4d88-b66b-2ead48415160)
+## 3.2 Colobração entre Classes
+* O objetivo deste tópico é apresentar as principais colobração entre as classes para executar suas funções dentro  do sistema.
+### 3.2.1 Cartão CRC
